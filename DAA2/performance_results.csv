@@ -1,0 +1,17 @@
+Algorithm,InputSize,InputType,TimeNanos,Comparisons,Swaps,ArrayAccesses,MemoryBytes
+InsertionSort,100,random,616800,517,2345,5207,0
+InsertionSort,100,sorted,15300,99,0,99,0
+InsertionSort,100,reverse,801900,480,5049,10578,0
+InsertionSort,100,nearly-sorted,151200,498,480,1458,0
+InsertionSort,1000,random,6795900,8593,250035,508663,0
+InsertionSort,1000,sorted,164600,999,0,999,0
+InsertionSort,1000,reverse,14911100,7987,500499,1008985,0
+InsertionSort,1000,nearly-sorted,569800,8473,30194,68861,0
+InsertionSort,10000,random,15029300,118974,24988008,50094990,0
+InsertionSort,10000,sorted,1084000,9999,0,9999,0
+InsertionSort,10000,reverse,23835600,113631,50004999,100123629,0
+InsertionSort,10000,nearly-sorted,4163100,119000,3134046,6387092,0
+InsertionSort,100000,random,918844200,1522512,2484292374,4970107260,0
+InsertionSort,100000,sorted,2040000,99999,0,99999,0
+InsertionSort,100000,reverse,1307383300,1468946,5000049999,10001568944,0
+InsertionSort,100000,nearly-sorted,78992700,1522191,306927288,615376767,0
